@@ -1,0 +1,1 @@
+This is the documentation for the Partier game. To view documentation on the server, refer to the [Partier server wiki](https://github.com/partier/emily/wiki).
