@@ -3,7 +3,7 @@
 
 ## History
 * [12 October 2014](https://docs.google.com/document/d/1noE49TGix-wAxeRBzWBiCmnBQkp7XgVupwsvwx-veOg)
-* [09 October 2014 Mid-Week](https://docs.google.com/document/d/15zX8daDJLAVe-Iesq5Xk5jnkdWhryig0UmuUWDq7Dm4)
+* [09 October 2014 (Mid-Week Tech Discussion)](https://docs.google.com/document/d/15zX8daDJLAVe-Iesq5Xk5jnkdWhryig0UmuUWDq7Dm4)
 * [05 October 2014](https://docs.google.com/document/d/1N_o1jqW5xp2eOhCOSaMFI4XIL2-MM47MzWfyWLZLzqg)
 * [21 September 2014](https://docs.google.com/document/d/1Y1nm6wXuehEIK_SmYAVs_ORdzFAuIhlzLif5iS4uqu4)
 * [28 September 2014](https://docs.google.com/document/d/1IEMOCi2_PEl67GZEo2bBGdxY1Z9cMkJSY4u9bdbrpcI)
