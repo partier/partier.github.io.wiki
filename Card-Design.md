@@ -2,6 +2,9 @@
 
 Cards are the core part of the _Partier_ experience and should be created with as much care as the rest of the application. Cards should be fun and lighthearted, easy to perform by anyone and shouldn't be offensive, destructive or actively work to subvert the party. Keep this in mind when creating the cards.
 
+Link to list of Cards in Google Spreadsheets:
+https://docs.google.com/spreadsheet/ccc?key=0Aj5uA_U1JlzedDhGcEhkTWZsT25Md2tjRGhGdjdFY1E&usp=sharing
+
 ## Card Titles
 
 Card titles should be the most memorable part of a card, and should be short enough to shout in a noisy room and retain their punch. Consider common things shouted in a loud party, such as "Shots!" or "Beer pong!"
