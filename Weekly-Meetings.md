@@ -1,4 +1,5 @@
 ## Planned Meetings
+* [23 October 2014](https://docs.google.com/document/d/1ofGbYPtnXwSOT4AQJYBy6L0oWwGf3j7IF6xTwnBVnDY)
 * [26 October 2014](https://docs.google.com/document/d/1CIsIXRavH63HYfBfOn1o2mCfXkyeI0H3XyWGfPHSkBE)
 
 ## History
