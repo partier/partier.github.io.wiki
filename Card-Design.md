@@ -40,3 +40,23 @@ While all robots are governed by Asimov's three laws of robotics, the HI-5 is go
 
 **Bad**  
 Pop and lock your arms and legs and try to high five as fast as you can. Don't worry if people don't want a high five, give them one anyway.
+
+## Card Types
+
+Each card is assigned to a single type that describes the kind of card it is.
+
+### Acting
+
+The card represents the player *becoming* someone else, such as turning into a character or personality.
+
+### Moving
+
+The card only alters the way the player moves, such as walking backwards or freezing.
+
+### Speaking
+
+The card alters the way the player talks or instructs the player to talk about a specific thing, such as talking in a high-pitched voice or giving a toast to someone who isn't there.
+
+### Daring
+
+The card instructs players to do something out of the ordinary, like wearing lots of hats or wearing an odd number of shoes.
