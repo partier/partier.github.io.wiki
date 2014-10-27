@@ -1,5 +1,5 @@
 ## Planned Meetings
-* [29 October 2014](https://docs.google.com/document/d/11_ethzjUsHVtsE6kfS1GM0i6kh8pywZpR1d00I_5CWk)
+* [29 October 2014](Pre-Halloween Dry Run)(https://docs.google.com/document/d/11_ethzjUsHVtsE6kfS1GM0i6kh8pywZpR1d00I_5CWk)
 * [02 November 2014](https://docs.google.com/document/d/1Tsl41HMNFFxgySHP1b8pubU6wnF0_QnAvjpkKBa_cAg)
 
 ## History
