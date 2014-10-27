@@ -1,8 +1,9 @@
 ## Planned Meetings
-* [23 October 2014](https://docs.google.com/document/d/1ofGbYPtnXwSOT4AQJYBy6L0oWwGf3j7IF6xTwnBVnDY)
-* [26 October 2014](https://docs.google.com/document/d/1CIsIXRavH63HYfBfOn1o2mCfXkyeI0H3XyWGfPHSkBE)
+* [29 October 2014](https://docs.google.com/document/d/11_ethzjUsHVtsE6kfS1GM0i6kh8pywZpR1d00I_5CWk)
+* [02 November 2014](https://docs.google.com/document/d/1Tsl41HMNFFxgySHP1b8pubU6wnF0_QnAvjpkKBa_cAg)
 
 ## History
+* [26 October 2014](https://docs.google.com/document/d/1CIsIXRavH63HYfBfOn1o2mCfXkyeI0H3XyWGfPHSkBE)
 * [19 October 2014](https://docs.google.com/document/d/1zVExDZu-Kc1xG2_ayDJMDMNTxKhZOtFuHCU8ezqQBjQ)
 * [12 October 2014](https://docs.google.com/document/d/1noE49TGix-wAxeRBzWBiCmnBQkp7XgVupwsvwx-veOg)
 * [09 October 2014 (Mid-Week Tech Discussion)](https://docs.google.com/document/d/15zX8daDJLAVe-Iesq5Xk5jnkdWhryig0UmuUWDq7Dm4)
