@@ -1,7 +1,9 @@
 ## Planned Meetings
-* [09 November 2014] (https://docs.google.com/document/d/1fO36PDo6H-MPQg8pCbSuEmRoQOrup1h2P_Km6a8zcKk)
+* [23 November 2014] (https://docs.google.com/document/d/18-cYB8CroT69OpKWQVLhdPu2lsMxtq_tV1E6yjSDi6c)
 
 ## History
+* [16 November 2014] (https://docs.google.com/document/d/1P_KHhT-Ka7OSJOOV7myw9bhwzs-7elWz8Y1Iw5oR_BM)
+* [09 November 2014] (https://docs.google.com/document/d/1fO36PDo6H-MPQg8pCbSuEmRoQOrup1h2P_Km6a8zcKk)
 * [02 November 2014](https://docs.google.com/document/d/1Tsl41HMNFFxgySHP1b8pubU6wnF0_QnAvjpkKBa_cAg)
 * [26 October 2014](https://docs.google.com/document/d/1CIsIXRavH63HYfBfOn1o2mCfXkyeI0H3XyWGfPHSkBE)
 * [19 October 2014](https://docs.google.com/document/d/1zVExDZu-Kc1xG2_ayDJMDMNTxKhZOtFuHCU8ezqQBjQ)
