@@ -3,6 +3,6 @@ It was a pretty quick meeting today. Congratulated ourselves and especially Zach
 
 We talked about what needs to be done for this week, most notably the PubNub integration. Jeff is still working on getting our testing platform up and running to streamline development in the future, and we still got questions for the Indie guys about what we can and can't do with the Minibooth if we get in. Been a busy week for us, and I'm sure we'll all be glad for a holiday weekend coming up! I know I am!
 
-That's all for this week. We'll catch you in two weeks, when everyone comes back from Thanksgiving holiday heavier but happier.
+That's all for this week. We'll catch you in two weeks, when everyone comes back from Thanksgiving holiday, heavier but happier.
 
 Ben
